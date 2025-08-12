@@ -1,1 +1,2 @@
 // Initial Flutter project setup
+// Setup project structure
