@@ -1,3 +1,4 @@
 // Initial Flutter project setup
 // Setup project structure
 // Add theme system
+// Add Riverpod
