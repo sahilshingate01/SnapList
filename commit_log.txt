@@ -2,3 +2,4 @@
 // Setup project structure
 // Add theme system
 // Add Riverpod
+// Setup Isar database
