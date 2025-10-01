@@ -10,3 +10,4 @@
 // Add list feature
 // Icon picker
 // Save lists
+// History feature
