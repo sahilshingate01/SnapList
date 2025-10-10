@@ -12,3 +12,4 @@
 // Save lists
 // History feature
 // UI improve
+// Settings screen
