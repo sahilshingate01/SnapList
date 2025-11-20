@@ -18,3 +18,4 @@
 // UI fix
 // Preferences
 // Bug fixes
+// Performance
