@@ -1,0 +1,24 @@
+// Auto-namespace fix for packages missing namespace declaration
+allprojects {
+    afterEvaluate { project ->
+        if (project.hasProperty('android')) {
+            try {
+                def android = project.android
+                if (android.hasProperty('namespace') && android.namespace == null) {
+                    // Extract namespace from AndroidManifest.xml
+                    def manifestFile = project.file('src/main/AndroidManifest.xml')
+                    if (manifestFile.exists()) {
+                        def manifest = new XmlSlurper().parse(manifestFile)
+                        def packageName = manifest.'@package'.text()
+                        if (packageName) {
+                            android.namespace = packageName
+                            println("[Namespace Fix] Set namespace for ${project.name}: ${packageName}")
+                        }
+                    }
+                }
+            } catch (Exception e) {
+                // Ignore errors
+            }
+        }
+    }
+}

@@ -1,0 +1,66 @@
+name: snaplist
+description: "SnapList - Instant grocery & task list app"
+repository: https://github.com/sahilshingate01/snaplist
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.4.0
+  
+  # Local Database
+  isar: ^3.1.0
+  isar_flutter_libs: ^3.1.0
+  
+  # OCR
+  google_mlkit_text_recognition: ^0.15.0
+  
+  # Voice
+  speech_to_text: ^7.3.0
+  permission_handler: ^11.0.1
+  
+  # Camera
+  camera: ^0.10.5
+  image_picker: ^1.0.4
+  
+  # UI
+  cupertino_icons: ^1.0.6
+  
+  # Utilities
+  path_provider: ^2.1.1
+  share_plus: ^7.2.1
+  intl: ^0.19.0
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  isar_generator: ^3.1.0
+  build_runner: ^2.4.6
+
+flutter:
+  uses-material-design: true
+  
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Manrope-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Manrope-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Manrope-Bold.ttf
+          weight: 700
+  
+  assets:
+    - assets/images/
+    - assets/icons/
