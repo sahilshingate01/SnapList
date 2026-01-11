@@ -14,13 +14,15 @@ A minimal, offline-first grocery and task list app for Android.
 - 📜 **Activity History** - Track recent changes to your lists
 - 🎨 **Customization** - Choose from 12 icons and 12 colors for each list
 
-## 🚀 Download
-
-Download the latest APK from [Releases](../../releases).
-
 ## 📱 Screenshots
 
-_(Screenshots coming soon)_
+<p align ="center">
+  <img src="assets/screenshots/screenshot_01.jpg" width="200" alt="Home Screen" />
+  <img src="assets/screenshots/screenshot_02.jpg" width="200" alt="Scan Screen" />
+  <img src="assets/screenshots/screenshot_03.jpg" width="200" alt="History Screen" />
+  <img src="assets/screenshots/screenshot_04.jpg" width="200" alt="Lists Screen" />
+  <img src="assets/screenshots/screenshot_05.jpg" width="200" alt="Settings Screen" />
+</p>
 
 ## 🛠️ Built With
 
